@@ -3,14 +3,14 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 import '../models/product.dart';
-
+import '../constants/app_constants.dart';
 
 
 class ProductService {
 
 
 static const String url =
-"https://dummyjson.com/products";
+AppConstants.productsUrl;
 
 
 

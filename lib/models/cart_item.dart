@@ -1,29 +1,13 @@
 import 'product.dart';
 
-
 class CartItem {
+  final Product product;
 
+  int quantity;
 
-final Product product;
+  CartItem({required this.product, this.quantity = 1});
 
-int quantity;
-
-
-
-CartItem({
-
-required this.product,
-
-this.quantity = 1,
-
-});
-
-
-double get totalPrice{
-
-return product.price * quantity;
-
-}
-
-
+  double get totalPrice {
+    return product.price * quantity;
+  }
 }

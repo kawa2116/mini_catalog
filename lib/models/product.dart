@@ -1,29 +1,20 @@
 class Product {
-
   final int id;
   final String title;
   final double price;
   final String image;
   final String description;
 
-
   Product({
-
     required this.id,
     required this.title,
     required this.price,
     required this.image,
     required this.description,
-
   });
 
-
-
-  factory Product.fromJson(Map<String,dynamic> json){
-
-
+  factory Product.fromJson(Map<String, dynamic> json) {
     return Product(
-
       id: json["id"],
 
       title: json["title"],
@@ -33,11 +24,6 @@ class Product {
       image: json["thumbnail"],
 
       description: json["description"],
-
     );
-
-
   }
-
-
 }
