@@ -18,7 +18,7 @@ Flutter 3.44.2
 Projeyi klonlayın:
 
 ```bash
-git clone 
+git clone "https://github.com/kawa2116/mini_catalog"
 
 Proje klasörüne girin:
 cd mini_catalog
